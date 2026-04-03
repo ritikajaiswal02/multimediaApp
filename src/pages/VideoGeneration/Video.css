@@ -1,0 +1,87 @@
+/* Video.css - Styles for Video upload and display */
+.video-upload-container {
+  max-width: 500px;
+  margin: 40px auto;
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 4px 24px rgba(76,99,255,0.10);
+  padding: 32px 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.video-upload-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 24px;
+}
+
+.video-upload-title {
+  font-size: 1.7rem;
+  font-weight: 700;
+  color: #6c63ff;
+}
+
+.video-upload-form {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  margin-bottom: 24px;
+}
+
+.video-upload-label {
+  font-weight: 600;
+  color: #444;
+}
+
+.video-upload-input {
+  margin-top: 8px;
+  padding: 10px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  font-size: 1rem;
+  width: 100%;
+}
+
+.video-upload-btn {
+  background: linear-gradient(90deg, #6c63ff 0%, #48c6ef 100%);
+  color: #fff;
+  border: none;
+  border-radius: 25px;
+  padding: 10px 20px;
+  font-weight: 700;
+  font-size: 1rem;
+  cursor: pointer;
+  box-shadow: 0 4px 14px rgba(76,99,255,0.15);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.video-upload-btn:hover {
+  transform: scale(1.07);
+  box-shadow: 0 8px 24px rgba(76,99,255,0.25);
+}
+
+.video-upload-preview {
+  margin-top: 18px;
+  max-width: 100%;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(76,99,255,0.10);
+}
+
+.video-upload-response {
+  margin-top: 18px;
+  color: #333;
+  font-size: 1.1rem;
+  background: #f3f4fa;
+  border-radius: 8px;
+  padding: 12px;
+}
+
+.video-upload-error {
+  color: #d32f2f;
+  font-weight: 600;
+  margin-top: 12px;
+}

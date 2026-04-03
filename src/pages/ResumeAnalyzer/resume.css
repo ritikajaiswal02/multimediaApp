@@ -1,0 +1,98 @@
+
+.resume-analyzer-container {
+	max-width: 480px;
+	margin: 40px auto;
+	background: #fff;
+	border-radius: 18px;
+	box-shadow: 0 6px 32px rgba(0,0,0,0.12);
+	padding: 32px 28px 28px 28px;
+	font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+.resume-analyzer-container h2 {
+	text-align: center;
+	color: #2a3a5e;
+	margin-bottom: 24px;
+	letter-spacing: 1px;
+}
+
+.resume-form {
+	display: flex;
+	flex-direction: column;
+	gap: 18px;
+}
+
+.resume-form label {
+	font-weight: 600;
+	color: #2a3a5e;
+	margin-bottom: 4px;
+}
+
+.resume-form textarea {
+	resize: vertical;
+	min-height: 90px;
+	border-radius: 8px;
+	border: 1.5px solid #bfc9d9;
+	padding: 10px 12px;
+	font-size: 1rem;
+	transition: border 0.2s;
+}
+
+.resume-form textarea:focus {
+	border: 1.5px solid #4f8cff;
+	outline: none;
+}
+
+.resume-form input[type="file"] {
+	border: none;
+	background: #f5f7fa;
+	padding: 8px 0;
+	font-size: 1rem;
+}
+
+.resume-form button {
+	background: linear-gradient(90deg, #4f8cff 0%, #6a82fb 100%);
+	color: #fff;
+	border: none;
+	border-radius: 8px;
+	padding: 12px 0;
+	font-size: 1.1rem;
+	font-weight: 600;
+	cursor: pointer;
+	box-shadow: 0 2px 8px rgba(79,140,255,0.08);
+	transition: background 0.2s, transform 0.1s;
+}
+
+.resume-form button:disabled {
+	background: #bfc9d9;
+	cursor: not-allowed;
+}
+
+.resume-form button:hover:not(:disabled) {
+	background: linear-gradient(90deg, #3a6eea 0%, #4f8cff 100%);
+	transform: translateY(-2px) scale(1.03);
+}
+
+.resume-response {
+	margin-top: 28px;
+	background: #f5f7fa;
+	border-radius: 10px;
+	padding: 18px 14px;
+	font-size: 1rem;
+	color: #2a3a5e;
+	box-shadow: 0 2px 8px rgba(44,62,80,0.06);
+	word-break: break-word;
+}
+
+.resume-response pre {
+	white-space: pre-wrap;
+	word-break: break-word;
+	margin: 0;
+	font-family: 'Fira Mono', 'Consolas', monospace;
+	font-size: 0.98rem;
+}
+
+.resume-response .error {
+	color: #e74c3c;
+	font-weight: 600;
+}

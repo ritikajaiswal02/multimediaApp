@@ -1,0 +1,110 @@
+/* Audio Generation Page Styles */
+.audio-generation-container {
+	background: linear-gradient(120deg, #f0f4ff 0%, #c7d2fe 100%);
+	border-radius: 18px;
+	box-shadow: 0 8px 32px rgba(99, 102, 241, 0.13);
+	padding: 2.5rem 2rem 2rem 2rem;
+	max-width: 520px;
+	margin: 2.5rem auto;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+}
+
+.audio-generation-container h2 {
+	color: #3730a3;
+	font-size: 2rem;
+	font-weight: 700;
+	margin-bottom: 1.5rem;
+	letter-spacing: 1px;
+}
+
+.audio-generation-container form {
+	width: 100%;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+}
+
+.audio-generation-container textarea {
+	border: 1.5px solid #6366f1;
+	border-radius: 10px;
+	font-size: 1.1rem;
+	font-family: inherit;
+	background: #fff;
+	color: #3730a3;
+	margin-bottom: 1rem;
+	transition: border 0.2s;
+	box-shadow: 0 2px 8px rgba(99, 102, 241, 0.07);
+}
+.audio-generation-container textarea:focus {
+	outline: none;
+	border: 2px solid #6366f1;
+}
+
+.audio-generation-container button[type="submit"] {
+	background: linear-gradient(90deg, #6366f1 30%, #818cf8 70%);
+	color: #fff;
+	border: none;
+	border-radius: 8px;
+	font-size: 1.1rem;
+	font-weight: 600;
+	padding: 0.6rem 2.2rem;
+	cursor: pointer;
+	box-shadow: 0 2px 8px rgba(99, 102, 241, 0.13);
+	transition: background 0.2s, transform 0.1s;
+}
+.audio-generation-container button[type="submit"]:hover:not(:disabled) {
+	background: linear-gradient(90deg, #818cf8 30%, #6366f1 70%);
+	transform: translateY(-2px) scale(1.03);
+}
+.audio-generation-container button[type="submit"]:disabled {
+	opacity: 0.7;
+	cursor: not-allowed;
+}
+
+.audio-generation-container .error {
+	color: #ef4444;
+	background: #fee2e2;
+	border-radius: 6px;
+	padding: 0.7rem 1.2rem;
+	margin-top: 1rem;
+	font-weight: 500;
+}
+
+.audio-generation-container .audio-output {
+	margin-top: 2rem;
+	width: 100%;
+	background: #fff;
+	border-radius: 12px;
+	box-shadow: 0 2px 8px rgba(99, 102, 241, 0.07);
+	padding: 1.5rem 1rem;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+}
+.audio-generation-container .audio-output h3 {
+	color: #6366f1;
+	margin-bottom: 1rem;
+	font-size: 1.2rem;
+}
+.audio-generation-container .audio-output .audio-controls {
+	display: flex;
+	align-items: center;
+	gap: 1.2rem;
+}
+.audio-generation-container .audio-output .download-btn {
+	padding: 0.5rem 1.2rem;
+	background: #6366f1;
+	color: #fff;
+	border: none;
+	border-radius: 5px;
+	font-weight: 600;
+	text-decoration: none;
+	font-size: 1rem;
+	transition: background 0.2s, transform 0.1s;
+}
+.audio-generation-container .audio-output .download-btn:hover {
+	background: #3730a3;
+	transform: scale(1.05);
+}
